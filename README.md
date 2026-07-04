@@ -3,9 +3,9 @@
 A group project for **AI352: Natural Language Processing** at Taibah University. The project classifies social media-style text statements into seven mental health / emotional categories, comparing traditional machine learning approaches against a fine-tuned transformer model.
 
 ## Team
-- Yousef Al-Juhani (4402962)
-- Ahmed Adel Al-Awfi (4403575)
-- Raed Abdulsalam Al-Maghdawi (4403569)
+- Yousef Al-Juhani
+- Ahmed Adel Al-Awfi
+- Raed Abdulsalam Al-Maghdawi
 
 ## Problem
 Analyzing text for signs of mental health conditions (anxiety, depression, suicidal ideation, etc.) can support early detection and intervention — for example in mental health chatbots (like Woebot, Ginger, Youper) or social media monitoring systems. The challenge is that mental health expressions overlap significantly, vary by context and dialect, and are difficult for traditional keyword-based systems to classify accurately.
